@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T09:38:26.545678",
-  "total_articles": 473,
+  "generated_at": "2026-12-08T23:00:09.959841",
+  "total_articles": 478,
   "by_category": {
-    "General": 403,
+    "General": 408,
     "Business & Policy": 12,
     "AI & Tech": 46,
     "Hardware & Chips": 5,
@@ -10,7 +10,7 @@
     "EV & Auto": 3
   },
   "top_sources": {
-    "Google News": 444,
+    "Google News": 449,
     "Wikipedia": 29
   }
 }
